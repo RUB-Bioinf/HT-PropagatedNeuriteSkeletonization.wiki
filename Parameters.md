@@ -1,0 +1,3 @@
+Epsilon:
+
+https://github.com/RUB-Bioinf/HT-PropagatedNeuriteSkeletonization/blob/a9a3539f358640d726cb749235b5061813be5c96/src/soft/soft_2dskeletonization/main.cpp#L68
