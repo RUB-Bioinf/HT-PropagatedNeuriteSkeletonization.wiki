@@ -48,3 +48,16 @@ To compute a Voronoi skeleton:
 ## Windows
 
 Instructions TBA
+
+### Docker Tools
+
+* ```docker system prune```
+Removes dangling docker images and clears the cache.
+Use this if you run into troubles when running the docker file.
+
+* ```docker ps -a```
+Displays all the running docker tasks. See the last column for the automatically generated name of your docker task.
+You can remove that task with `docker stop` and `docker remove`.
+Read up on the docker documentation on your own on how to do this.
+
+Make sure you have permission to run these commands.
