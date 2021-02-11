@@ -3,6 +3,10 @@ This page will give an outline of the planned features and methods for this pipe
 ### Dynamic Parameter Reading via file
 
 Place a `config.json` in the input directory to read all parameters to be used during the pipeline.
+Currently used static parameters that should be made dynamically:
+* TBA
+* TBA
+* TBA
 
 ### Dynamic Docker User Permissions
 
@@ -30,6 +34,7 @@ This should be made more dynamically!
 
 ### Expansive Logging and Error Handling
 The pipeline needs more detailed `cout` and error messages.
+These should also be logged in a text file with a timestamp.
 
 ### Updated Results File
 The pipeline needs more (in regards of quality and quantity) result files.
