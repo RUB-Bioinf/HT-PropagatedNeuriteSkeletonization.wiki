@@ -44,6 +44,9 @@ With every run, a `protocoll` file should be created, detailing the used paramet
 This helps reproduceability.
 This file should be fed back into a new run to use as input parameters.
 
+### Load Reduction
+There should be a option to dynamically adjust the number of threads used when running concurrent operations.
+
 ### Backintegration with NeuronJ
 NeuronJ can save manual neurite tracings as a file.
 This datastructure must be reverse engineered and the pipeline should output the calculated skeleton as such a file to be used within NeuronJ.
