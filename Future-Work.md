@@ -8,6 +8,9 @@ Currently used static parameters that should be made dynamically:
 * TBA
 * TBA
 
+### Branching- and Terminal- Point Coordinates
+Add an output that displays the coordinates of every branching- and end-point for the skeletons.
+
 ### Dynamic Docker User Permissions
 
 Use `$id` to check your user preferences.
