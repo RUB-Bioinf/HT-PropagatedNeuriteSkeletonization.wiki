@@ -16,6 +16,15 @@ Add an output that displays the coordinates of every branching- and end-point fo
 Use `$id` to check your user preferences.
 These should be fed to the docker to avoid permission conflicts.
 
+### Dynamic File Name Lengths
+
+When the filename length does not match a certain number of characters, the toolbox throws a `segmentation fault` error.
+The pipeline should be able to deal with an arbitrary filename length.
+
+Example filename that throws the error: `RK3_20200522_MDN_A_01_Alexa488_01`
+
+The corrected filename that works: `RK3_20200522_MDN_A_0_01_Alexa488_01`
+
 ### User Branch Selection
 When running the pipeline, the user should be able to choose the branch (and commit?) they want to use on the fly.
 Maybe use a `$ read` for that?
