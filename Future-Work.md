@@ -44,6 +44,15 @@ Currently the length of potential filenames is hardcoded.
 This leads to problems when trying to use arbitrary data.
 This should be made more dynamically!
 
+### Dealing with Artifacts
+Sometimes channels have artifacts in them.
+These might originate from bubbles of air, staining errors or areas that are out of focus.
+
+The pipeline should be made able to deal with this.
+The following options should be implemented:
+* Upper and lower bounds for nucleus area sizes
+* A optional binary mask for every input image. This mask should indicate areas that the algorithm will ignore.
+
 ### Expansive Logging and Error Handling
 The pipeline needs more detailed `cout` and error messages.
 These should also be logged in a text file with a timestamp.
