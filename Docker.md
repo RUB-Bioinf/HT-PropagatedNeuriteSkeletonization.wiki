@@ -6,7 +6,7 @@ Note that using the pipeline with Docker only works for Linux systems.
 
 Download and install the Docker software from the respective website: https://www.docker.com/
 
-## Example Images
+## Example Docker Images
 
 You can download a running example Docker image here: https://github.com/RUB-Bioinf/HT-PropagatedNeuriteSkeletonization/releases
 
@@ -21,24 +21,34 @@ To do this, use this guide to set up a `run.sh`.
 Once created, use the terminal to navigate to the directory you saved the file in.
 Run the file using `$ \. run.sh`
 
-## run.sh
+## build.sh
 
-If you want to compile and run the pipeline directly from docker and GitHub, create `run.sh` with these contents:
+If you want to compile and run the pipeline directly from docker and GitHub, you can create bash scripts to build and run the docker.
+First, you can create a `build.sh` with these contents:
 
 ```
-docker build . --no-cache --pull --progress tty --force-rm --tag compskel:1.0 && docker run -v </path/to/your/input/directory>:/HT-NeuriteDurixSkSkeletonization/ressources -v </path/to/your/output/directory>:/HT-NeuriteDurixSkSkeletonization/output compskel:1.0
+docker build . --no-cache --pull --progress tty --force-rm --tag compskel:1.0 && docker run -v </path/to/your/input/directory>:/HT-NeuriteDurixSkSkeletonization/ressources -v </path/to/your/output/directory>:/HT-NeuriteDurixSkSkeletonization/output compskel
 ```
 
 Note, how this is all a single line input.
+
+If you run this file, it will set up a docker image for you. This image will automatically download all needed libraries (Such as Fiji) and check out the latest version of the master branch. Then it will run the pipelines with the directories you have specified using the `-v` tags.
+
+## run.sh
+
+After setting up the docker image, you can create a `run.sh` to run the previously built image:
+
+```
+docker run -v </path/to/your/input/directory>:/HT-PropagatedNeuriteSkeletonization/ressources -v </path/to/your/output/directory>:/HT-PropagatedNeuriteSkeletonization/output compskel
+```
 
 ***
 
 Make sure to replace all pointy brackets with your own folder paths
 
-# Data Structure within the Docker
+# Testing the Docker Image
 
-Sometimes the data structure within the Docker can be a bit confusing.
-Use this guide to get an overview on how the docker operates: **TBA**.
+You can download example data from this wiki Page: https://github.com/RUB-Bioinf/HT-PropagatedNeuriteSkeletonization/wiki/Example-Data
 
 # Docker Tools
 
