@@ -27,7 +27,7 @@ If you want to compile and run the pipeline directly from docker and GitHub, you
 First, you can create a `build.sh` with these contents:
 
 ```
-docker build . --no-cache --pull --progress tty --force-rm --tag compskel:1.0 && docker run -v </path/to/your/input/directory>:/HT-NeuriteDurixSkSkeletonization/ressources -v </path/to/your/output/directory>:/HT-NeuriteDurixSkSkeletonization/output compskel
+docker build . --no-cache --pull --progress tty --force-rm --tag compskel:1.0 && docker run -v </path/to/your/input/directory>:/HT-NeuriteDurixSkSkeletonization/resources -v </path/to/your/output/directory>:/HT-NeuriteDurixSkSkeletonization/output compskel
 ```
 
 Note, how this is all a single line input.
@@ -39,7 +39,7 @@ If you run this file, it will set up a docker image for you. This image will aut
 After setting up the docker image, you can create a `run.sh` to run the previously built image:
 
 ```
-docker run -v </path/to/your/input/directory>:/HT-PropagatedNeuriteSkeletonization/ressources -v </path/to/your/output/directory>:/HT-PropagatedNeuriteSkeletonization/output compskel
+docker run -v </path/to/your/input/directory>:/HT-PropagatedNeuriteSkeletonization/resources -v </path/to/your/output/directory>:/HT-PropagatedNeuriteSkeletonization/output compskel
 ```
 
 ***
