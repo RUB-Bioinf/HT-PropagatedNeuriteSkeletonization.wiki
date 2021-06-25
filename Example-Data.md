@@ -4,7 +4,12 @@ This page will give a short overview on how to download and run the pipeline on 
 
 ## Download
 
-A link to download example data will soon be available.
+You can download free example data via this release page: https://github.com/RUB-Bioinf/HT-PropagatedNeuriteSkeletonization/releases/tag/0.0.9
+
+This release provides two sets of different phenotypic cell outgrowths and stainings.
+In the published works, these sets were used during the statistical evaluations.
+
+**Note** that you should still use the latest release for soruce code or Docker images!
 
 ## Setup
 
@@ -58,6 +63,22 @@ As an example, this would be a valid file structure the pipeline can work with:
 ```
 
 In practice, this example would be used, if you were to use plated in-vitro cells and wanted to organize them in folders named after their origin wells.
+
+***
+
+If you have downloaded the provided example data (see above) you will see that the naming conventions and data structures have changed.
+This is no problem and will work for evaluations as well.
+
+Using the provided data, the structure should look like this:
+
+```
+/ resources
+  / primary-mesencephalic-dopaminergic-cells
+     / ...
+
+  / example-SH-SY5Y
+     / ...
+```
 
 ### Output
 This is the output directory for everything the pipeline calculates.
