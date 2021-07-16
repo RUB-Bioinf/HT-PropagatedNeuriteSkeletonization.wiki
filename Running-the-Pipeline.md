@@ -23,9 +23,10 @@ Read up on how to use the example docker here: https://github.com/RUB-Bioinf/HT-
 
 ## Windows
 
-Instructions TBA.
+Not yet supported natively.
 
-Not yet supported.
+However, you can set up a virtual linux machine on your windows device using tools like [VirtualBox](https://www.virtualbox.org/).
+Once set up, you can link your windows directories to the virtual box and run the pipeline there, using the Linux instructions (listed above).
 
 ## Extra Files
 
