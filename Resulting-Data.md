@@ -26,6 +26,13 @@ The number of nodes within the skeleton that have at least 3 other nodes connect
 This number can be interpreted as the total number of branching points within your nuclei.
 
 ### (3) Hausdorff Distance (px)
+Because a pruned skeleton is computed, the shape that can be reconstructed with the skeleton only approximates the original neurite shape.
+The *Hausdorff Distance* measures the difference between the orginal neurite shape and the shape represented by its corresponding skeleton.
+If more than 1 shape (neurite) is given, the output is the average over the Hausdorff distances for each shape. 
+This value can change depending on the given pruning parameter (epsilon). Here, lower values imply that the skeletons present a (mathematically) good representation of the original input.
+
+If you use the same input parameters and data but exclusively different **sensible** values for epsion, the lowest HD value indicates the most accurate results overall.
+So, if you want to find a suitable epsilon parameter you can use this metric with a single neurite per input image to benchmark your results or approach sensible epsilon values iteratively for your in vitro image quality environment.
 
 ### (4) Calculation time (ms)
 Number of milliseconds this file needed to be processed.
